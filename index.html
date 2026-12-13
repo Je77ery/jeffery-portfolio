@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<!-- saved from url=(0237)file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overo Jeffery | Data Analyst &amp; Data Scientist</title>
+  <style>
+    /* ── Reset & Variables ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:    #0a192f;
+      --navy2:   #112240;
+      --navy3:   #1d3461;
+      --slate:   #8892b0;
+      --light:   #ccd6f6;
+      --white:   #e6f1ff;
+      --green:   #64ffda;
+      --green2:  #0affe0;
+      --card:    #112240;
+      --border:  rgba(100,255,218,.15);
+      --radius:  12px;
+      --trans:   all .25s ease;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--navy);
+      color: var(--slate);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: var(--green); text-decoration: none; transition: var(--trans); }
+    a:hover { color: var(--green2); }
+
+    /* ── Scrollbar ── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--navy); }
+    ::-webkit-scrollbar-thumb { background: var(--navy3); border-radius: 3px; }
+
+    /* ── Nav ── */
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.2rem 6%;
+      background: rgba(10,25,47,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      transition: var(--trans);
+    }
+    .nav-logo {
+      font-size: 1.4rem; font-weight: 700;
+      color: var(--green); letter-spacing: .5px;
+    }
+    .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+    .nav-links a {
+      color: var(--light); font-size: .9rem;
+      letter-spacing: .5px; font-weight: 500;
+    }
+    .nav-links a:hover { color: var(--green); }
+    .nav-links a span { color: var(--green); margin-right: 4px; font-size: .8rem; }
+
+    /* ── Hero ── */
+    #hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 0 10%;
+      position: relative; overflow: hidden;
+    }
+    .hero-tag {
+      color: var(--green); font-size: .95rem; font-family: monospace;
+      margin-bottom: 1.2rem; letter-spacing: 1px;
+      animation: fadeUp .6s ease both;
+    }
+    #hero h1 {
+      font-size: clamp(2.8rem, 7vw, 5rem); font-weight: 800;
+      color: var(--white); line-height: 1.1;
+      animation: fadeUp .6s .1s ease both;
+    }
+    #hero h2 {
+      font-size: clamp(1.5rem, 4vw, 2.8rem); font-weight: 700;
+      color: var(--slate); margin-top: .5rem;
+      animation: fadeUp .6s .2s ease both;
+    }
+    .hero-desc {
+      max-width: 540px; margin-top: 1.4rem; font-size: 1.05rem;
+      animation: fadeUp .6s .3s ease both;
+    }
+    .hero-btns {
+      display: flex; gap: 1.2rem; margin-top: 2.5rem; flex-wrap: wrap;
+      animation: fadeUp .6s .4s ease both;
+    }
+    .btn {
+      padding: .85rem 2rem; border-radius: 6px;
+      font-weight: 600; font-size: .95rem; cursor: pointer;
+      transition: var(--trans); letter-spacing: .5px;
+    }
+    .btn-outline {
+      border: 1px solid var(--green); color: var(--green); background: transparent;
+    }
+    .btn-outline:hover { background: rgba(100,255,218,.1); }
+    .btn-solid {
+      background: var(--green); color: var(--navy); border: 1px solid var(--green);
+    }
+    .btn-solid:hover { background: var(--green2); transform: translateY(-2px); }
+    .hero-grid {
+      position: absolute; right: 8%; top: 50%; transform: translateY(-50%);
+      display: grid; grid-template-columns: repeat(3,1fr); gap: 1rem;
+      opacity: .18; pointer-events: none;
+      animation: fadeUp .8s .5s ease both;
+    }
+    .hero-grid div {
+      width: 60px; height: 60px; border-radius: 8px;
+      border: 1px solid var(--green);
+    }
+
+    /* ── Sections ── */
+    section { padding: 100px 10%; }
+    .section-title {
+      display: flex; align-items: center; gap: 1rem;
+      margin-bottom: 3rem;
+    }
+    .section-title h2 {
+      font-size: 1.8rem; font-weight: 700; color: var(--light);
+      white-space: nowrap;
+    }
+    .section-title span { color: var(--green); margin-right: 4px; font-family: monospace; }
+    .section-title::after {
+      content: ''; flex: 1; height: 1px; background: var(--border);
+    }
+
+    /* ── About ── */
+    #about .about-grid {
+      display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; align-items: start;
+    }
+    #about p { margin-bottom: 1rem; font-size: 1.02rem; }
+    #about p strong { color: var(--light); }
+    .about-stats {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 2rem;
+    }
+    .stat-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.4rem;
+      text-align: center; transition: var(--trans);
+    }
+    .stat-card:hover { border-color: var(--green); transform: translateY(-4px); }
+    .stat-card .num { font-size: 2.2rem; font-weight: 800; color: var(--green); }
+    .stat-card .label { font-size: .85rem; margin-top: .3rem; color: var(--slate); }
+    .about-img-wrap {
+      position: relative; display: flex; justify-content: center;
+    }
+    .about-avatar {
+      width: 260px; height: 260px; border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--navy3) 0%, #0d3061 100%);
+      border: 2px solid var(--green);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 5rem; color: var(--green);
+      position: relative; z-index: 2;
+    }
+    .about-avatar::after {
+      content: ''; position: absolute; inset: -12px;
+      border: 1px solid var(--green); border-radius: var(--radius);
+      z-index: -1; opacity: .4;
+    }
+
+    /* ── Skills ── */
+    #skills .skills-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem;
+    }
+    .skill-group {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.8rem;
+      transition: var(--trans);
+    }
+    .skill-group:hover { border-color: var(--green); }
+    .skill-group h3 { color: var(--green); font-size: .9rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 1.2rem; }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: .6rem; }
+    .tag {
+      background: rgba(100,255,218,.08); color: var(--green);
+      border: 1px solid rgba(100,255,218,.2); border-radius: 4px;
+      padding: .35rem .8rem; font-size: .85rem; font-family: monospace;
+      transition: var(--trans);
+    }
+    .tag:hover { background: rgba(100,255,218,.18); }
+
+    /* ── Experience ── */
+    #experience .timeline { position: relative; padding-left: 2rem; }
+    #experience .timeline::before {
+      content: ''; position: absolute; left: 0; top: 8px; bottom: 0;
+      width: 2px; background: var(--border);
+    }
+    .exp-item {
+      position: relative; padding: 0 0 3rem 2.5rem;
+    }
+    .exp-item::before {
+      content: ''; position: absolute; left: -2.5rem; top: 8px;
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--green); border: 2px solid var(--navy);
+      box-shadow: 0 0 12px rgba(100,255,218,.5);
+    }
+    .exp-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: .5rem; margin-bottom: .8rem; }
+    .exp-title { font-size: 1.15rem; font-weight: 700; color: var(--light); }
+    .exp-company { color: var(--green); font-size: .95rem; margin-top: .2rem; }
+    .exp-date {
+      background: rgba(100,255,218,.08); color: var(--green);
+      border: 1px solid var(--border); border-radius: 20px;
+      padding: .25rem .9rem; font-size: .8rem; font-family: monospace;
+      white-space: nowrap;
+    }
+    .exp-list { list-style: none; margin-top: .8rem; }
+    .exp-list li {
+      padding: .3rem 0 .3rem 1.2rem; position: relative; font-size: .95rem;
+    }
+    .exp-list li::before { content: '▸'; position: absolute; left: 0; color: var(--green); }
+
+    /* ── Projects ── */
+    #projects .filter-bar {
+      display: flex; gap: .8rem; flex-wrap: wrap; margin-bottom: 2.5rem;
+    }
+    .filter-btn {
+      padding: .45rem 1.2rem; border-radius: 20px; font-size: .85rem;
+      border: 1px solid var(--border); background: transparent;
+      color: var(--slate); cursor: pointer; transition: var(--trans);
+    }
+    .filter-btn.active, .filter-btn:hover {
+      border-color: var(--green); color: var(--green); background: rgba(100,255,218,.08);
+    }
+    .projects-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.5rem;
+    }
+    .project-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.8rem;
+      display: flex; flex-direction: column; gap: 1rem;
+      transition: var(--trans); position: relative; overflow: hidden;
+    }
+    .project-card::before {
+      content: ''; position: absolute; top: 0; left: 0;
+      width: 100%; height: 3px;
+      background: linear-gradient(90deg, var(--green), transparent);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .3s ease;
+    }
+    .project-card:hover::before { transform: scaleX(1); }
+    .project-card:hover { transform: translateY(-6px); border-color: rgba(100,255,218,.4); }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; }
+    .card-icon { font-size: 2rem; }
+    .card-links { display: flex; gap: .8rem; }
+    .card-links a { font-size: 1.1rem; color: var(--slate); transition: var(--trans); }
+    .card-links a:hover { color: var(--green); }
+    .card-title { font-size: 1.1rem; font-weight: 700; color: var(--light); }
+    .card-acc {
+      display: inline-block; color: var(--green);
+      background: rgba(100,255,218,.1); border: 1px solid rgba(100,255,218,.2);
+      border-radius: 4px; padding: .15rem .6rem; font-size: .8rem;
+      font-weight: 700; margin-top: .4rem;
+    }
+    .card-desc { font-size: .92rem; flex: 1; }
+    .card-tags { display: flex; flex-wrap: wrap; gap: .5rem; }
+    .card-tag {
+      font-size: .78rem; color: var(--green); font-family: monospace;
+      background: rgba(100,255,218,.06); border: 1px solid rgba(100,255,218,.15);
+      padding: .2rem .6rem; border-radius: 3px;
+    }
+    .project-card.hidden { display: none; }
+
+    /* ── Education ── */
+    #education .edu-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;
+    }
+    .edu-card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 2rem;
+      transition: var(--trans);
+    }
+    .edu-card:hover { border-color: var(--green); transform: translateY(-4px); }
+    .edu-icon { font-size: 2.5rem; margin-bottom: 1rem; }
+    .edu-degree { font-size: 1.15rem; font-weight: 700; color: var(--light); }
+    .edu-field { color: var(--green); font-size: .95rem; margin: .3rem 0; }
+    .edu-uni { font-size: .9rem; }
+
+    /* ── Contact ── */
+    #contact { text-align: center; }
+    #contact p { max-width: 500px; margin: 0 auto 2.5rem; font-size: 1.05rem; }
+    .contact-links { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-top: 3rem; }
+    .contact-link {
+      display: flex; align-items: center; gap: .6rem;
+      color: var(--slate); font-size: .95rem; transition: var(--trans);
+    }
+    .contact-link:hover { color: var(--green); }
+    .contact-link span { font-size: 1.3rem; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center; padding: 2.5rem;
+      border-top: 1px solid var(--border);
+      font-size: .85rem; font-family: monospace;
+    }
+    footer a { color: var(--green); }
+
+    /* ── Animations ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .reveal {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ── Responsive ── */
+    @media (max-width: 900px) {
+      section { padding: 80px 6%; }
+      #hero { padding: 0 6%; }
+      #about .about-grid { grid-template-columns: 1fr; }
+      .about-img-wrap { display: none; }
+      .hero-grid { display: none; }
+    }
+    @media (max-width: 600px) {
+      nav { padding: 1rem 5%; }
+      .nav-links { gap: 1.2rem; }
+      .nav-links a { font-size: .8rem; }
+      .projects-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav>
+  <div class="nav-logo">OJ.</div>
+  <ul class="nav-links">
+    <li><a href="file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html#about"><span>01.</span>About</a></li>
+    <li><a href="file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html#skills"><span>02.</span>Skills</a></li>
+    <li><a href="file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html#experience"><span>03.</span>Experience</a></li>
+    <li><a href="file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html#projects"><span>04.</span>Projects</a></li>
+    <li><a href="file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html#education"><span>05.</span>Education</a></li>
+    <li><a href="file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html#contact"><span>06.</span>Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── Hero ── -->
+<section id="hero">
+  <p class="hero-tag">Hi, my name is</p>
+  <h1>Overo Jeffery.</h1>
+  <h2>I turn data into decisions.</h2>
+  <p class="hero-desc">
+    Data Scientist &amp; Analyst specialising in predictive analytics, machine learning, and
+    data-driven decision-making. I build models and dashboards that move the needle.
+  </p>
+  <div class="hero-btns">
+    <a href="file:///Users/tejiri/Library/Application%20Support/Claude/local-agent-mode-sessions/5fe874fb-b5c8-466b-a79c-5436111556a5/8ccffde1-66fb-428d-b7d4-16d02a39a5c8/local_6dcd7650-57a5-41dc-8fd7-e9a5e05c44fa/outputs/overo_jeffery_portfolio.html#projects" class="btn btn-outline">View My Work</a>
+    <a href="https://github.com/Je77ery/portfolio" target="_blank" class="btn btn-solid">GitHub Profile</a>
+  </div>
+  <div class="hero-grid">
+    <div></div><div></div><div></div>
+    <div></div><div></div><div></div>
+    <div></div><div></div><div></div>
+  </div>
+</section>
+
+<!-- ── About ── -->
+<section id="about">
+  <div class="section-title reveal">
+    <h2><span>01.</span> About Me</h2>
+  </div>
+  <div class="about-grid">
+    <div>
+      <p class="reveal">
+        I'm a <strong>Data Scientist &amp; Analyst</strong> with an MSc in Data Science and a BSc in Mechanical Engineering.
+        I specialise in converting complex, messy data into clear insights and production-ready models that directly
+        improve business outcomes.
+      </p>
+      <p class="reveal">
+        My work spans the full analytics stack — from <strong>exploratory data analysis and statistical modelling</strong>
+        in Python and R, to deploying <strong>deep learning pipelines</strong> with TensorFlow and PyTorch, to building
+        <strong>executive-facing dashboards</strong> in Tableau and Power BI.
+      </p>
+      <p class="reveal">
+        I've applied these skills across healthcare (skin cancer detection), aviation (British Airways sentiment analysis),
+        consulting (KPMG customer segmentation), and financial systems — always with a focus on
+        <strong>rigour, reproducibility, and real-world impact</strong>.
+      </p>
+      <div class="about-stats reveal">
+        <div class="stat-card"><div class="num">7+</div><div class="label">Projects Completed</div></div>
+        <div class="stat-card"><div class="num">96%</div><div class="label">Best Model Accuracy</div></div>
+        <div class="stat-card"><div class="num">50K+</div><div class="label">Reviews Analysed</div></div>
+        <div class="stat-card"><div class="num">15%</div><div class="label">Conversion Rate Lift</div></div>
+      </div>
+    </div>
+    <div class="about-img-wrap reveal">
+      <div class="about-avatar">👨‍💻</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Skills ── -->
+<section id="skills">
+  <div class="section-title reveal">
+    <h2><span>02.</span> Technical Skills</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-group reveal">
+      <h3>Languages</h3>
+      <div class="skill-tags">
+        <span class="tag">Python</span>
+        <span class="tag">SQL</span>
+        <span class="tag">R</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h3>Machine Learning</h3>
+      <div class="skill-tags">
+        <span class="tag">Scikit-Learn</span>
+        <span class="tag">TensorFlow</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">XGBoost</span>
+        <span class="tag">Random Forest</span>
+        <span class="tag">SVM</span>
+        <span class="tag">ResNet-50</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h3>Data Analysis</h3>
+      <div class="skill-tags">
+        <span class="tag">Pandas</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Matplotlib</span>
+        <span class="tag">Seaborn</span>
+        <span class="tag">EDA</span>
+        <span class="tag">Hypothesis Testing</span>
+        <span class="tag">Regression Models</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h3>BI &amp; Visualisation</h3>
+      <div class="skill-tags">
+        <span class="tag">Tableau</span>
+        <span class="tag">Power BI</span>
+        <span class="tag">Interactive Dashboards</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h3>NLP &amp; Text Analytics</h3>
+      <div class="skill-tags">
+        <span class="tag">NLP</span>
+        <span class="tag">BeautifulSoup</span>
+        <span class="tag">TF-IDF</span>
+        <span class="tag">Word2Vec</span>
+        <span class="tag">Sentiment Analysis</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h3>Methods</h3>
+      <div class="skill-tags">
+        <span class="tag">Feature Engineering</span>
+        <span class="tag">PCA</span>
+        <span class="tag">K-Means Clustering</span>
+        <span class="tag">RFM Analysis</span>
+        <span class="tag">Cross-Validation</span>
+        <span class="tag">OOP</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Experience ── -->
+<section id="experience">
+  <div class="section-title reveal">
+    <h2><span>03.</span> Work Experience</h2>
+  </div>
+  <div class="timeline">
+
+    <div class="exp-item reveal">
+      <div class="exp-header">
+        <div>
+          <div class="exp-title">Data Scientist &amp; Machine Learning Engineer</div>
+          <div class="exp-company">Independent Research</div>
+        </div>
+        <span class="exp-date">2023 – Present</span>
+      </div>
+      <ul class="exp-list">
+        <li>Developed a deep learning model for skin lesion classification achieving <strong style="color:var(--light)">93% accuracy</strong> using CNNs and TensorFlow/PyTorch.</li>
+        <li>Built a predictive model for COVID-19 cases, integrating patient metadata (age, sex, anatomy) to enhance diagnostic accuracy.</li>
+        <li>Designed an advanced image processing pipeline for medical image analysis incorporating hair removal and data augmentation techniques.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item reveal">
+      <div class="exp-header">
+        <div>
+          <div class="exp-title">Data Analyst</div>
+          <div class="exp-company">Manchester Metropolitan University</div>
+        </div>
+        <span class="exp-date">2023</span>
+      </div>
+      <ul class="exp-list">
+        <li>Performed EDA on large datasets, identifying trends and patterns to drive strategic decision-making.</li>
+        <li>Conducted statistical analysis in R applying hypothesis testing and regression models to generate actionable insights.</li>
+        <li>Developed interactive Tableau dashboards visualising key business insights for stakeholders.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item reveal">
+      <div class="exp-header">
+        <div>
+          <div class="exp-title">Data Analytics Consultant</div>
+          <div class="exp-company">KPMG Virtual Internship</div>
+        </div>
+        <span class="exp-date">2023</span>
+      </div>
+      <ul class="exp-list">
+        <li>Assessed data quality and integrity ensuring consistency across large datasets.</li>
+        <li>Performed customer segmentation analysis, leading to a <strong style="color:var(--light)">15% improvement</strong> in targeted marketing effectiveness.</li>
+        <li>Built Tableau dashboards to visualise customer behaviour trends, helping executives make data-driven decisions.</li>
+      </ul>
+    </div>
+
+    <div class="exp-item reveal">
+      <div class="exp-header">
+        <div>
+          <div class="exp-title">Data Science &amp; Predictive Modelling Intern</div>
+          <div class="exp-company">British Airways Virtual Internship</div>
+        </div>
+        <span class="exp-date">2023</span>
+      </div>
+      <ul class="exp-list">
+        <li>Scraped and analysed <strong style="color:var(--light)">50,000+ customer reviews</strong> using BeautifulSoup and NLP techniques, identifying key drivers of customer satisfaction.</li>
+        <li>Built a machine learning model to predict customer booking behaviour, improving booking conversion rates by <strong style="color:var(--light)">15%</strong>.</li>
+        <li>Designed interactive Tableau dashboards enabling executives to visualise sentiment trends and optimise marketing campaigns.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Projects ── -->
+<section id="projects">
+  <div class="section-title reveal">
+    <h2><span>04.</span> Featured Projects</h2>
+  </div>
+
+  <div class="filter-bar reveal">
+    <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+    <button class="filter-btn" onclick="filterProjects('ml', this)">Machine Learning</button>
+    <button class="filter-btn" onclick="filterProjects('nlp', this)">NLP / Analytics</button>
+    <button class="filter-btn" onclick="filterProjects('viz', this)">Data Viz</button>
+    <button class="filter-btn" onclick="filterProjects('python', this)">Python / Dev</button>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- 1. Skin Lesion -->
+    <div class="project-card reveal" data-cat="ml">
+      <div class="card-top">
+        <span class="card-icon">🔬</span>
+        <div class="card-links">
+          <a href="https://drive.google.com/drive/folders/1FVo2_BC12-zKbi_t7rWr5ZZEJoSHvTMo?usp=drive_link" target="_blank" title="View Work">📂</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">Deep Learning for Skin Lesion Classification</div>
+        <span class="card-acc">93% Accuracy</span>
+      </div>
+      <p class="card-desc">
+        ResNet-50 deep learning model for early melanoma detection trained on HAM10000 &amp; BCN20000 datasets.
+        Includes custom preprocessing pipeline with hair removal, contrast adjustment, and data augmentation to handle class imbalance.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">PyTorch</span>
+        <span class="card-tag">TensorFlow</span>
+        <span class="card-tag">ResNet-50</span>
+        <span class="card-tag">CNN</span>
+        <span class="card-tag">ROC-AUC</span>
+      </div>
+    </div>
+
+    <!-- 2. Car Price -->
+    <div class="project-card reveal" data-cat="ml">
+      <div class="card-top">
+        <span class="card-icon">🚗</span>
+        <div class="card-links">
+          <a href="https://drive.google.com/drive/folders/1_aj0TSgv-0GEkVuUpWuLM-Br2KLzxn7R?usp=drive_link" target="_blank" title="View Work">📂</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">Car Price Prediction using Machine Learning</div>
+        <span class="card-acc">96% Accuracy</span>
+      </div>
+      <p class="card-desc">
+        End-to-end regression model predicting car prices from Auto Trader data. Applied PolynomialFeatures, PCA, Target Encoding,
+        SelectKBest, RFECV, and hyperparameter tuning. Evaluated with MAE, MSE, and R² score.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">Scikit-Learn</span>
+        <span class="card-tag">PCA</span>
+        <span class="card-tag">Feature Engineering</span>
+        <span class="card-tag">Regression</span>
+        <span class="card-tag">EDA</span>
+      </div>
+    </div>
+
+    <!-- 3. British Airways -->
+    <div class="project-card reveal" data-cat="nlp">
+      <div class="card-top">
+        <span class="card-icon">✈️</span>
+        <div class="card-links">
+          <a href="https://drive.google.com/drive/folders/1AZw-MTh51grV-R_R2glvKn1bdLpSx4Mb?usp=drive_link" target="_blank" title="View Work">📂</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">British Airways Customer Review Analysis</div>
+        <span class="card-acc">50K+ Reviews</span>
+      </div>
+      <p class="card-desc">
+        Scraped and analysed 50,000+ Skytrax reviews using BeautifulSoup and NLP. Applied TF-IDF and Word2Vec for feature
+        extraction, then trained Logistic Regression, Random Forest, and SVM models for sentiment classification.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">NLP</span>
+        <span class="card-tag">BeautifulSoup</span>
+        <span class="card-tag">TF-IDF</span>
+        <span class="card-tag">Sentiment Analysis</span>
+        <span class="card-tag">Tableau</span>
+      </div>
+    </div>
+
+    <!-- 4. Sprocket -->
+    <div class="project-card reveal" data-cat="nlp">
+      <div class="card-top">
+        <span class="card-icon">🎯</span>
+        <div class="card-links">
+          <a href="https://drive.google.com/drive/folders/1udroDtrQThVV9w0ZWDp8dNgMKJohet8Q?usp=drive_link" target="_blank" title="View Work">📂</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">Sprocket Central Customer Analytics (KPMG)</div>
+        <span class="card-acc">+15% Marketing Lift</span>
+      </div>
+      <p class="card-desc">
+        RFM analysis and K-Means clustering to identify high-value customers for Sprocket Central. Built CLV and purchase
+        frequency features, then used Decision Trees, Random Forest, and Gradient Boosting for targeting predictions.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">RFM Analysis</span>
+        <span class="card-tag">K-Means</span>
+        <span class="card-tag">Gradient Boosting</span>
+        <span class="card-tag">Segmentation</span>
+        <span class="card-tag">Tableau</span>
+      </div>
+    </div>
+
+    <!-- 5. Football Analysis -->
+    <div class="project-card reveal" data-cat="viz">
+      <div class="card-top">
+        <span class="card-icon">⚽</span>
+        <div class="card-links">
+          <a href="https://github.com/Je77ery/portfolio" target="_blank" title="View on GitHub">📂</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">Manchester United 2025–26 Performance Analysis</div>
+        <span class="card-acc">FBref Data</span>
+      </div>
+      <p class="card-desc">
+        Full analytics pipeline on Manchester United's 2025–26 season stats scraped from FBref. Built 5 Tableau charts
+        (Top Scorers, Goals per 90 bubble chart, G+A stacked bar, positional breakdown, and an attacking efficiency
+        pitch heatmap by zone) — assembled into a multi-chart dashboard.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">Python</span>
+        <span class="card-tag">Tableau</span>
+        <span class="card-tag">EDA</span>
+        <span class="card-tag">Web Scraping</span>
+        <span class="card-tag">Dashboard</span>
+      </div>
+    </div>
+
+    <!-- 6. Bank System -->
+    <div class="project-card reveal" data-cat="python">
+      <div class="card-top">
+        <span class="card-icon">🏦</span>
+        <div class="card-links">
+          <a href="https://drive.google.com/file/d/1b5MjkpEbumghITtav0nax3pTUiv7RA_t/view?usp=drive_link" target="_blank" title="View Code">💻</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">Bank Management System (FCMB App Simulation)</div>
+      </div>
+      <p class="card-desc">
+        Full banking CLI simulation in Python using OOP. Customer/Account/Bank class hierarchy with PIN authentication,
+        3-attempt lockout, balance checks, withdrawals, deposits, transfers, and timestamped transaction logging to flat files.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">Python</span>
+        <span class="card-tag">OOP</span>
+        <span class="card-tag">File Handling</span>
+        <span class="card-tag">Encapsulation</span>
+      </div>
+    </div>
+
+    <!-- 7. Traffic Light -->
+    <div class="project-card reveal" data-cat="python">
+      <div class="card-top">
+        <span class="card-icon">🚦</span>
+        <div class="card-links">
+          <a href="https://drive.google.com/file/d/12yDQqOXny3ZyNAqFn4Y9WpfEpyOc3hdb/view?usp=drive_link" target="_blank" title="View Code">💻</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">Traffic Light Simulation (Tkinter GUI)</div>
+      </div>
+      <p class="card-desc">
+        GUI-based traffic light application built with Python's Tkinter. Uses OOP (TrafficLights class), StringVar
+        tracking, and itemconfig() for real-time canvas updates. Event-driven design with radio button controls.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">Python</span>
+        <span class="card-tag">Tkinter</span>
+        <span class="card-tag">OOP</span>
+        <span class="card-tag">Event-Driven</span>
+      </div>
+    </div>
+
+    <!-- 8. Vending Machine -->
+    <div class="project-card reveal" data-cat="python">
+      <div class="card-top">
+        <span class="card-icon">🥤</span>
+        <div class="card-links">
+          <a href="https://drive.google.com/file/d/16CxD6pRt0EFez_oYgYfa_proItVvqtTI/view?usp=drive_link" target="_blank" title="View Code">💻</a>
+        </div>
+      </div>
+      <div>
+        <div class="card-title">Vending Machine Management System</div>
+      </div>
+      <p class="card-desc">
+        Python + Pandas vending machine system with admin/customer roles. Admin authentication with lockout, stock management,
+        inventory merging via pd.merge(), and full purchase flow with change calculation and error handling.
+      </p>
+      <div class="card-tags">
+        <span class="card-tag">Python</span>
+        <span class="card-tag">Pandas</span>
+        <span class="card-tag">CSV Handling</span>
+        <span class="card-tag">OOP</span>
+        <span class="card-tag">Authentication</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Education ── -->
+<section id="education">
+  <div class="section-title reveal">
+    <h2><span>05.</span> Education</h2>
+  </div>
+  <div class="edu-grid">
+    <div class="edu-card reveal">
+      <div class="edu-icon">🎓</div>
+      <div class="edu-degree">Master of Science</div>
+      <div class="edu-field">Data Science</div>
+      <div class="edu-uni">Advanced study in machine learning, statistical modelling, predictive analytics, and big data technologies.</div>
+    </div>
+    <div class="edu-card reveal">
+      <div class="edu-icon">⚙️</div>
+      <div class="edu-degree">Bachelor of Science</div>
+      <div class="edu-field">Mechanical Engineering</div>
+      <div class="edu-uni">Rigorous quantitative and analytical foundation in mathematics, physics, and systems modelling.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ── -->
+<section id="contact">
+  <div class="section-title reveal" style="justify-content:center;">
+    <h2><span>06.</span> Get In Touch</h2>
+  </div>
+  <p class="reveal">
+    I'm open to data analyst, data scientist, and ML engineering roles.
+    Whether you have a project, a question, or just want to connect — my inbox is always open.
+  </p>
+  <a href="mailto:tejiov@yahoo.com" class="btn btn-outline reveal" style="display:inline-block;">
+    Say Hello ✉️
+  </a>
+  <div class="contact-links reveal">
+    <a href="https://github.com/Je77ery/portfolio" target="_blank" class="contact-link">
+      <span>💻</span> GitHub
+    </a>
+    <a href="mailto:tejiov@yahoo.com" class="contact-link">
+      <span>📧</span> tejiov@yahoo.com
+    </a>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer>
+  <p>Designed &amp; built by <a href="https://github.com/Je77ery" target="_blank">Overo Jeffery</a> &nbsp;·&nbsp; 2025</p>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Project filter
+  function filterProjects(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.project-card').forEach(card => {
+      card.classList.toggle('hidden', cat !== 'all' && card.dataset.cat !== cat);
+    });
+  }
+
+  // Navbar shadow on scroll
+  window.addEventListener('scroll', () => {
+    document.querySelector('nav').style.boxShadow =
+      window.scrollY > 50 ? '0 4px 30px rgba(0,0,0,.4)' : 'none';
+  });
+</script>
+
+
+</body></html>
